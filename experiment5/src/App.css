@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #eceaea; 
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+.counter {
+  background: #f5f5f5;
+  padding: 2rem;
+  width: 320px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.counter__value {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 1rem 0;
+}
+
+.counter__mid {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #1e73e8;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #155ec4;
+}
+
+.reset {
+  display: block;
+  width: 120px;
+  margin: 15px auto 0; 
+}

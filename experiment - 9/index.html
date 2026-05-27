@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FitLife Gym</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-black text-white scroll-smooth">
+
+<!-- HEADER -->
+
+<header class="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-md">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- LOGO -->
+
+    <div class="flex items-center gap-3">
+
+      <div class="bg-orange-500 p-3 rounded-full">
+        <i class="fa-solid fa-dumbbell text-white text-xl"></i>
+      </div>
+
+      <h1 class="text-3xl font-bold">FitLife</h1>
+
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+
+      <ul class="hidden md:flex gap-8 text-lg font-medium">
+
+        <li>
+          <a href="#home" class="hover:text-orange-500 transition">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#programs" class="hover:text-orange-500 transition">
+            Programs
+          </a>
+        </li>
+
+        <li>
+          <a href="#trainers" class="hover:text-orange-500 transition">
+            Trainers
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" class="hover:text-orange-500 transition">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </div>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section id="home"
+class="min-h-screen flex items-center bg-gradient-to-r from-black via-gray-900 to-orange-900 px-6 pt-24">
+
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+
+      <h2 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+
+        Transform Your
+        <span class="text-orange-500">Body & Mind</span>
+
+      </h2>
+
+      <p class="text-gray-300 text-lg mb-8">
+
+        Join FitLife Gym and achieve your dream physique with expert trainers,
+        yoga classes, personalized diet plans and advanced gym equipment.
+
+      </p>
+
+      <!-- JOIN BUTTON -->
+
+      <button id="joinBtn"
+      class="bg-orange-500 hover:bg-orange-600 px-8 py-4 rounded-full text-lg font-bold transition">
+
+        Join Now
+
+      </button>
+
+    </div>
+
+    <div>
+
+      <img
+      src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop"
+      alt="Gym"
+      class="rounded-3xl shadow-2xl">
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- JOIN MODAL -->
+
+<div id="joinModal"
+class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50 px-4">
+
+  <div class="bg-gray-900 p-8 rounded-3xl max-w-lg w-full relative">
+
+    <button id="closeJoin"
+    class="absolute top-4 right-5 text-3xl hover:text-orange-500">
+
+      &times;
+
+    </button>
+
+    <h2 class="text-3xl font-bold text-orange-500 text-center mb-6">
+
+      Registration Form
+
+    </h2>
+
+    <form id="joinForm" class="space-y-5">
+
+      <input
+      type="text"
+      placeholder="Full Name"
+      class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+      required>
+
+      <input
+      type="email"
+      placeholder="Email Address"
+      class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+      required>
+
+      <input
+      type="tel"
+      placeholder="Phone Number"
+      class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+      required>
+
+      <button
+      type="submit"
+      class="w-full bg-orange-500 hover:bg-orange-600 py-4 rounded-xl font-bold">
+
+        Register
+
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<!-- PROGRAMS SECTION -->
+
+<section id="programs" class="py-24 px-6 bg-gray-950">
+
+  <div class="max-w-7xl mx-auto text-center">
+
+    <h2 class="text-5xl font-bold mb-16">
+      Our Programs
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <!-- WEIGHT TRAINING -->
+
+      <div class="bg-gray-900 rounded-3xl overflow-hidden shadow-xl">
+
+        <img
+        src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1200&auto=format&fit=crop"
+        alt="Weight Training"
+        class="h-60 w-full object-cover">
+
+        <div class="p-7">
+
+          <h3 class="text-2xl font-bold text-orange-500 mb-4">
+            Weight Training
+          </h3>
+
+          <p class="text-gray-300 mb-5">
+            Build strength and muscles with advanced gym equipment.
+          </p>
+
+          <button onclick="openModal('weightModal')"
+          class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full">
+
+            Know More
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- YOGA -->
+
+      <div class="bg-gray-900 rounded-3xl overflow-hidden shadow-xl">
+
+        <img
+        src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1200&auto=format&fit=crop"
+        alt="Yoga"
+        class="h-60 w-full object-cover">
+
+        <div class="p-7">
+
+          <h3 class="text-2xl font-bold text-orange-500 mb-4">
+            Yoga Classes
+          </h3>
+
+          <p class="text-gray-300 mb-5">
+            Improve flexibility and mental wellness.
+          </p>
+
+          <button onclick="openModal('yogaModal')"
+          class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full">
+
+            Know More
+
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- DIET -->
+
+      <div class="bg-gray-900 rounded-3xl overflow-hidden shadow-xl">
+
+        <img
+        src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200&auto=format&fit=crop"
+        alt="Diet"
+        class="h-60 w-full object-cover">
+
+        <div class="p-7">
+
+          <h3 class="text-2xl font-bold text-orange-500 mb-4">
+            Diet Plans
+          </h3>
+
+          <p class="text-gray-300 mb-5">
+            Personalized nutrition plans for healthy lifestyle.
+          </p>
+
+          <button onclick="openModal('dietModal')"
+          class="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-full">
+
+            Know More
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- WEIGHT MODAL -->
+
+<div id="weightModal"
+class="modal hidden fixed inset-0 bg-black/70 items-center justify-center z-50 px-4">
+
+<div class="bg-gray-900 p-8 rounded-3xl max-w-2xl w-full relative">
+
+<button onclick="closeModal('weightModal')"
+class="absolute top-4 right-5 text-3xl">
+
+&times;
+
+</button>
+
+<h2 class="text-3xl font-bold text-orange-500 mb-5">
+Weight Training
+</h2>
+
+<p class="text-gray-300 mb-5">
+
+Weight training improves muscle strength, stamina, endurance and body posture.
+
+</p>
+
+<h3 class="text-xl font-bold mb-4">
+Methods of Weight Training
+</h3>
+
+<ul class="list-disc pl-5 space-y-3 text-gray-300">
+
+<li>Strength Training</li>
+<li>Hypertrophy Training</li>
+<li>Circuit Training</li>
+<li>Functional Training</li>
+
+</ul>
+
+</div>
+</div>
+
+<!-- YOGA MODAL -->
+
+<div id="yogaModal"
+class="modal hidden fixed inset-0 bg-black/70 items-center justify-center z-50 px-4">
+
+<div class="bg-gray-900 p-8 rounded-3xl max-w-2xl w-full relative">
+
+<button onclick="closeModal('yogaModal')"
+class="absolute top-4 right-5 text-3xl">
+
+&times;
+
+</button>
+
+<h2 class="text-3xl font-bold text-orange-500 mb-5">
+Yoga Classes
+</h2>
+
+<p class="text-gray-300 mb-5">
+
+Yoga helps improve flexibility, breathing, focus and mental peace.
+
+</p>
+
+<h3 class="text-xl font-bold mb-4">
+Types of Yoga & Advantages
+</h3>
+
+<ul class="list-disc pl-5 space-y-3 text-gray-300">
+
+<li>Hatha Yoga - Best for beginners</li>
+<li>Vinyasa Yoga - Improves stamina</li>
+<li>Power Yoga - Builds strength</li>
+<li>Ashtanga Yoga - Increases endurance</li>
+
+</ul>
+
+</div>
+</div>
+
+<!-- DIET MODAL -->
+
+<div id="dietModal"
+class="modal hidden fixed inset-0 bg-black/70 items-center justify-center z-50 px-4">
+
+<div class="bg-gray-900 p-8 rounded-3xl max-w-2xl w-full relative">
+
+<button onclick="closeModal('dietModal')"
+class="absolute top-4 right-5 text-3xl">
+
+&times;
+
+</button>
+
+<h2 class="text-3xl font-bold text-orange-500 mb-5">
+Balanced Diet Plan
+</h2>
+
+<p class="text-gray-300 mb-5">
+
+A healthy diet improves body recovery and muscle growth.
+
+</p>
+
+<div class="overflow-x-auto">
+
+<table class="w-full border border-gray-700">
+
+<tr class="bg-orange-500">
+
+<th class="p-3">Meal</th>
+<th class="p-3">Diet</th>
+
+</tr>
+
+<tr class="border border-gray-700">
+
+<td class="p-3">Breakfast</td>
+<td class="p-3">Milk, Oats, Banana, Eggs</td>
+
+</tr>
+
+<tr class="border border-gray-700">
+
+<td class="p-3">Lunch</td>
+<td class="p-3">Rice, Chicken/Paneer, Salad</td>
+
+</tr>
+
+<tr class="border border-gray-700">
+
+<td class="p-3">Snacks</td>
+<td class="p-3">Dry Fruits, Protein Shake</td>
+
+</tr>
+
+<tr class="border border-gray-700">
+
+<td class="p-3">Dinner</td>
+<td class="p-3">Chapati, Vegetables, Soup</td>
+
+</tr>
+
+</table>
+
+</div>
+
+</div>
+</div>
+
+<!-- MEMBERSHIP -->
+
+<section class="py-24 px-6 bg-gradient-to-r from-gray-900 to-black">
+
+<div class="max-w-7xl mx-auto text-center">
+
+<h2 class="text-5xl font-bold mb-16">
+Membership Plans
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="bg-gray-900 rounded-3xl p-10">
+
+<h3 class="text-3xl font-bold mb-4">Monthly</h3>
+
+<p class="text-5xl font-bold text-orange-500 mb-6">
+₹999
+</p>
+
+<button onclick="openPayment('Monthly Plan - ₹999')"
+class="bg-orange-500 px-6 py-3 rounded-full">
+
+Choose Plan
+
+</button>
+
+</div>
+
+<div class="bg-orange-500 text-black rounded-3xl p-10">
+
+<h3 class="text-3xl font-bold mb-4">Quarterly</h3>
+
+<p class="text-5xl font-bold mb-6">
+₹2499
+</p>
+
+<button onclick="openPayment('Quarterly Plan - ₹2499')"
+class="bg-black text-white px-6 py-3 rounded-full">
+
+Choose Plan
+
+</button>
+
+</div>
+
+<div class="bg-gray-900 rounded-3xl p-10">
+
+<h3 class="text-3xl font-bold mb-4">Annual</h3>
+
+<p class="text-5xl font-bold text-orange-500 mb-6">
+₹7999
+</p>
+
+<button onclick="openPayment('Annual Plan - ₹7999')"
+class="bg-orange-500 px-6 py-3 rounded-full">
+
+Choose Plan
+
+</button>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PAYMENT MODAL -->
+
+<div id="paymentModal"
+class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50 px-4">
+
+<div class="bg-gray-900 p-8 rounded-3xl max-w-lg w-full relative">
+
+<button onclick="closePayment()"
+class="absolute top-4 right-5 text-3xl hover:text-orange-500">
+
+&times;
+
+</button>
+
+<h2 class="text-3xl font-bold text-orange-500 mb-5 text-center">
+Payment Page
+</h2>
+
+<p id="selectedPlan"
+class="text-center text-gray-300 mb-6"></p>
+
+<form id="paymentForm" class="space-y-5">
+
+<input type="text"
+placeholder="Card Holder Name"
+class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+required>
+
+<input type="text"
+placeholder="Card Number"
+class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+required>
+
+<div class="grid grid-cols-2 gap-4">
+
+<input type="text"
+placeholder="MM/YY"
+class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+required>
+
+<input type="password"
+placeholder="CVV"
+class="w-full p-4 rounded-xl bg-gray-800 border border-gray-700"
+required>
+
+</div>
+
+<button type="submit"
+class="w-full bg-orange-500 hover:bg-orange-600 py-4 rounded-xl font-bold">
+
+Pay Now
+
+</button>
+
+</form>
+
+</div>
+</div>
+
+<!-- TRAINERS -->
+
+<section id="trainers" class="py-24 px-6 bg-gray-950">
+
+<div class="max-w-7xl mx-auto text-center">
+
+<h2 class="text-5xl font-bold mb-16">
+Expert Trainers
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<!-- TRAINER 1 -->
+
+<div class="bg-gray-900 rounded-3xl overflow-hidden shadow-xl">
+
+<img
+src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1200&auto=format&fit=crop"
+alt="Trainer"
+class="h-80 w-full object-cover">
+
+<div class="p-6">
+
+<h3 class="text-2xl font-bold text-orange-500 mb-3">
+Arjun Mehta
+</h3>
+
+<p class="text-gray-300">
+
+Expert in muscle building and strength training.
+
+</p>
+
+</div>
+</div>
+
+<!-- TRAINER 2 -->
+
+<div class="bg-gray-900 rounded-3xl overflow-hidden shadow-xl">
+
+<img
+src="https://images.unsplash.com/photo-1594381898411-846e7d193883?q=80&w=1200&auto=format&fit=crop"
+alt="Riya Sharma"
+class="h-80 w-full object-cover">
+
+<div class="p-6">
+
+<h3 class="text-2xl font-bold text-orange-500 mb-3">
+Riya Sharma
+</h3>
+
+<p class="text-gray-300">
+
+Professional yoga trainer and wellness expert.
+
+</p>
+
+</div>
+</div>
+
+<!-- TRAINER 3 -->
+
+<div class="bg-gray-900 rounded-3xl overflow-hidden shadow-xl">
+
+<img
+src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop"
+alt="Trainer"
+class="h-80 w-full object-cover">
+
+<div class="p-6">
+
+<h3 class="text-2xl font-bold text-orange-500 mb-3">
+Kabir Singh
+</h3>
+
+<p class="text-gray-300">
+
+Cardio and fat loss specialist trainer.
+
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="py-24 px-6 bg-black">
+
+<div class="max-w-4xl mx-auto text-center">
+
+<h2 class="text-5xl font-bold mb-12">
+Contact Us
+</h2>
+
+<div class="bg-gray-900 rounded-3xl p-10 space-y-8">
+
+<div class="flex items-center justify-center gap-4">
+
+<i class="fa-solid fa-phone text-orange-500"></i>
+
+<p>+91 9876543210</p>
+
+</div>
+
+<div class="flex items-center justify-center gap-4">
+
+<i class="fa-solid fa-location-dot text-orange-500"></i>
+
+<p>Raj Nagar, Ghaziabad, Uttar Pradesh</p>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer class="bg-gray-950 py-6 text-center">
+
+<p class="text-gray-400">
+
+<i class="fa-regular fa-copyright"></i>
+
+2026 FitLife Gym. All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
